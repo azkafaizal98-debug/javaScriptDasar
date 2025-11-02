@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .head h2 {
+            width: 100%;
+            text-align: center;
+            color: pink;
+            text-transform: uppercase;        }
+
+        .container{
+            width: 100%;
+        }
+        .row1{
+            height: 200px;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+        }
+        .inputGrup{
+            width: 40%;
+            margin: auto 10px;
+        }
+        input{
+            width: 100%;
+            padding: 8px 10px;
+            border: 1.5px solid pink;
+        }
+
+        input:hover{
+            border:1.5px solid wheat;
+        }
+
+        .row2{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        button{
+            padding: 10px;
+            width: 30%;
+            background-color: pink;
+            border: none;
+            border-radius: 6px;
+        }
+        .row3{
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+            color: pink;
+            border: 1px solid pink;
+            padding: 30px 0;
+            width: 30%;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="head">
+        <h2>Pembagian</h2>
+    </div>
+
+      <div class="container">
+        <div class="row1">
+            <div class="inputGrup"><input type="number" id="angka1" class="fromControl" placeholder="Angka 1"></div>
+            <div class="inputGrup"><input type="number" id="angka2" class="fromControl" placeholder="Angka 2"></div>
+        </div>
+        <div class="row2">
+            <button type="button" class="btn" id="btnJumlah">Jumlah</button>
+        </div>
+        <div class="row3">
+            <span id="hasil">Hasil</span>
+        </div>
+    </div>
+
+    <script src="js/LatihanTipeData.js"></script>
+</body>
+</html>

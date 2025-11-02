@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .judul{
+            width: 100%;
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: red;
+        }
+
+        .container{
+            display: flex;
+            width: 100%;
+            justify-content: center;
+            align-items: center;
+            height: 250px;
+        }
+        .input-group input{
+            width: 100px;
+            height: 8px;
+            padding: 10px;
+            margin: auto;
+            margin: 10px;
+            border: 1px solid red;
+            text-align: center;
+        }
+        .input-group input::placeholder{
+            text-align: center;
+            font-size: 8px;
+        }
+
+        select{
+            padding: 8px;
+            border: 1px solid red;
+            text-align: center;
+        }
+
+        option{
+            text-align: center;
+        }
+
+        button{
+            width: 100px;
+            height: 30px;
+            background-color: red;
+            border-radius: 10px;
+            border: none;
+            color: white;
+        }
+
+        .mx-4{
+            width: 100px;
+        }
+
+        span{
+            width: 100px;
+            text-align: center;
+            margin: 10px;
+            border: 1px solid red;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="judul">Operator Antarmatika</div>
+    <div class="container">
+        <div class="col-2">
+            <div class="input-group">
+                <input id="artiMatikaAngka1" type="text"  class="form-control" placeholder="Masukan Angka 1">
+            </div>
+        </div>
+        <div class="col-2">
+            <div class="input-group">
+                <select name="" id="operatorAntarmatika" class="from-select">
+                    <option selected>Pilih Operator</option>
+                    <option value="+">+</option>
+                    <option value="-">-</option>
+                    <option value="*">x</option>
+                    <option value="/">/</option>
+                    <option value="%">%</option>
+                </select>
+            </div>
+        </div>
+        <div class="col-2">
+               <div class="input-group">
+                <input id="artiMatikaAngka2" type="text"  class="form-control" placeholder="Masukan Angka 2">
+            </div>
+        </div>
+        <div class="col-2">
+           
+                <button class="btn btn-primary" id="buttonAritmatika">Hasil Hitung</button>            
+                
+                 <span class="mx-4" id="hasilOperator">Hasil</span>
+
+        </div>
+    </div>
+    <div class="judul">Operator Logika</div>
+    <div class="container">
+        <div class="col-2">
+            <div class="input-group">
+                <input id="logika1" type="text"  class="form-control" placeholder="Masukan Angka 1/0">
+            </div>
+        </div>
+        <div class="col-2">
+            <div class="input-group">
+                <select name="" id="operatorLogika" class="from-select">
+                    <option selected>Pilih Operator</option>
+                    <option value="&&">AND</option>
+                    <option value="||">OR</option>
+                </select>
+            </div>
+        </div>
+        <div class="col-2">
+               <div class="input-group">
+                <input id="logika2" type="text"  class="form-control" placeholder="Masuka Angka 1/0">
+            </div>
+        </div>
+        <div class="col-2">
+           
+                <button class="btn btn-primary" id="buttonLogika">Hasil Hitung</button>            
+                
+                 <span class="mx-4" id="hasilLogika">Hasil</span>
+
+        </div>
+    </div>
+    <script src="js/latihanOperator.js"></script>
+</body>
+</html>
